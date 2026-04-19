@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Four Seasons Hotel Tirana — Luksi Absolut në Bllok</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+        crossorigin="anonymous" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet"
+        crossorigin="anonymous" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Raleway:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ============================================================
+     LOADING SCREEN
+     ============================================================ -->
+<div id="loading-screen">
+  <div class="loader-content">
+    <div class="loader-logo">Four Seasons <span>Tirana</span></div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+    <p class="loader-text">Loading luxury experience…</p>
+  </div>
+</div>
+
+<!-- ============================================================
+     BACK TO TOP BUTTON
+     ============================================================ -->
+<button id="backToTop" title="Back to Top" aria-label="Kthehu lart">
+  <i class="bi bi-chevron-up"></i>
+</button>
+
+<!-- ============================================================
+     NAVBAR
+     ============================================================ -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand" href="#home">
+      Four Seasons <span class="gold-text">Tirana</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+            aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#rooms">Dhoma</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Shërbime</a></li>
+        <li class="nav-item"><a class="nav-link" href="#pricing">Çmime</a></li>
+        <li class="nav-item"><a class="nav-link" href="#booking">Check-in</a></li>
+        <li class="nav-item"><a class="nav-link" href="#restaurant">Restaurant</a></li>
+        <li class="nav-item"><a class="nav-link" href="#feedback">Feedback</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Kontakt</a></li>
+        <li class="nav-item ms-lg-2">
+          <a class="btn btn-gold btn-sm" href="#booking">
+            <i class="bi bi-calendar-check me-1"></i>Rezervo
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ============================================================
+     HERO SECTION
+     ============================================================ -->
+<section id="home" class="hero-section">
+  <!-- Hero Slider -->
+  <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="5000">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <div class="hero-slide slide-1"></div>
+      </div>
+      <div class="carousel-item">
+        <div class="hero-slide slide-2"></div>
+      </div>
+      <div class="carousel-item">
+        <div class="hero-slide slide-3"></div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+
+  <!-- Hero Overlay Content -->
+  <div class="hero-overlay">
+    <div class="container text-center text-white">
+      <div class="hero-badge animate-fade-down">★ 5-Star Luxury Hotel — Blloku, Tiranë ★</div>
+      <h1 class="hero-title animate-fade-up">
+        Four Seasons <span class="gold-text">Tirana</span>
+      </h1>
+      <p class="hero-subtitle animate-fade-up delay-1">Luksi Absolut në Zemër të Bllokut</p>
+      <p class="hero-desc animate-fade-up delay-2">
+        Përjetoni luksurin e vërtetë në Bllokun e Tiranës — ku çdo detaj është menduar me kujdes të jashtëzakonshëm për kënaqësinë tuaj.
+      </p>
+      <div class="hero-actions animate-fade-up delay-3">
+        <a href="#booking" class="btn btn-gold btn-lg me-3">
+          <i class="bi bi-calendar-check me-2"></i>Rezervo Tani
+        </a>
+        <a href="#rooms" class="btn btn-outline-light btn-lg">
+          <i class="bi bi-grid-3x3-gap me-2"></i>Shiko Dhomat
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quick search bar -->
+  <div class="hero-search-bar animate-fade-up delay-4">
+    <div class="container">
+      <div class="search-box">
+        <div class="row g-2 align-items-end">
+          <div class="col-md-3">
+            <label class="form-label text-white small">Check-in</label>
+            <input type="date" class="form-control" id="heroCheckin" />
+          </div>
+          <div class="col-md-3">
+            <label class="form-label text-white small">Check-out</label>
+            <input type="date" class="form-control" id="heroCheckout" />
+          </div>
+          <div class="col-md-3">
+            <label class="form-label text-white small">Tipi i Dhomës</label>
+            <select class="form-select" id="heroRoomType">
+              <option value="">Të gjitha dhomat</option>
+              <option value="single">Single Room</option>
+              <option value="double">Double Room</option>
+              <option value="deluxe">Deluxe Room</option>
+              <option value="family">Family Suite</option>
+              <option value="presidential">Presidential Suite</option>
+            </select>
+          </div>
+          <div class="col-md-3">
+            <button class="btn btn-gold w-100" id="heroSearchBtn">
+              <i class="bi bi-search me-2"></i>Kërko
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ABOUT SECTION
+     ============================================================ -->
+<section id="about" class="section-padding bg-light-luxury">
+  <div class="container">
+    <div class="row align-items-center g-5">
+      <div class="col-lg-6" data-aos="fade-right">
+        <div class="about-image-wrapper">
+          <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=700&q=80"
+               alt="Four Seasons Hotel Tirana Lobby" class="about-img img-fluid rounded-luxury shadow-luxury" />
+          <div class="about-badge-float">
+            <span class="badge-number">25+</span>
+            <span class="badge-label">Vite Eksperiencë</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <div class="section-tag">Rreth Nesh</div>
+        <h2 class="section-title">Mirësevini në <span class="gold-text">Four Seasons Tirana</span></h2>
+        <p class="section-text">
+          Four Seasons Hotel Tirana është destinacioni i luksurit absolut në zemër të Bllokut. Me standard ndërkombëtar
+          dhe shërbim 5-ylësh, ofrojmë një përvojë të paharrueshme për biznesmenë, turistë dhe çifte.
+        </p>
+        <p class="section-text">
+          E vendosur në adresën më prestigjioze të Tiranës — Rruga Ibrahim Rugova, Blloku — çdo dhomë,
+          çdo korridor dhe çdo shërbim është dizajnuar për t'ju bërë të ndiheni si royalty.
+        </p>
+
+        <!-- Amenities Grid -->
+        <div class="amenities-grid mt-4">
+          <div class="amenity-item" data-bs-toggle="tooltip" title="WiFi me shpejtësi 1Gbps">
+            <div class="amenity-icon"><i class="bi bi-wifi"></i></div>
+            <span>WiFi</span>
+          </div>
+          <div class="amenity-item" data-bs-toggle="tooltip" title="Pishinë olimpike">
+            <div class="amenity-icon"><i class="bi bi-water"></i></div>
+            <span>Pool</span>
+          </div>
+          <div class="amenity-item" data-bs-toggle="tooltip" title="Spa & Wellness Center">
+            <div class="amenity-icon"><i class="bi bi-droplet-fill"></i></div>
+            <span>Spa</span>
+          </div>
+          <div class="amenity-item" data-bs-toggle="tooltip" title="Parking i sigurt 200 vende">
+            <div class="amenity-icon"><i class="bi bi-p-circle-fill"></i></div>
+            <span>Parking</span>
+          </div>
+          <div class="amenity-item" data-bs-toggle="tooltip" title="Restaurant Michelin Star">
+            <div class="amenity-icon"><i class="bi bi-cup-hot-fill"></i></div>
+            <span>Restaurant</span>
+          </div>
+          <div class="amenity-item" data-bs-toggle="tooltip" title="Lounge Bar 24/7">
+            <div class="amenity-icon"><i class="bi bi-balloon-fill"></i></div>
+            <span>Bar</span>
+          </div>
+          <div class="amenity-item" data-bs-toggle="tooltip" title="Fitness Center premium">
+            <div class="amenity-icon"><i class="bi bi-activity"></i></div>
+            <span>Gym</span>
+          </div>
+          <div class="amenity-item" data-bs-toggle="tooltip" title="Concierge 24/7">
+            <div class="amenity-icon"><i class="bi bi-bell-fill"></i></div>
+            <span>Concierge</span>
+          </div>
+        </div>
+
+        <div class="mt-4">
+          <a href="#rooms" class="btn btn-gold me-3">Shiko Dhomat</a>
+          <a href="#contact" class="btn btn-outline-dark">Na Kontaktoni</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stats Row -->
+    <div class="stats-row mt-5 pt-4" data-aos="fade-up">
+      <div class="row text-center g-4">
+        <div class="col-6 col-md-3">
+          <div class="stat-card">
+            <div class="stat-number" data-count="250">0</div>
+            <div class="stat-label">Dhoma & Suite</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-card">
+            <div class="stat-number" data-count="15000">0</div>
+            <div class="stat-label">Klientë të Kënaqur</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-card">
+            <div class="stat-number" data-count="25">0</div>
+            <div class="stat-label">Vite Eksperiencë</div>
+          </div>
+        </div>
+        <div class="col-6 col-md-3">
+          <div class="stat-card">
+            <div class="stat-number" data-count="50">0</div>
+            <div class="stat-label">Çmime Ndërkombëtare</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ROOMS SECTION
+     ============================================================ -->
+<section id="rooms" class="section-padding">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="section-tag">Akomodim</div>
+      <h2 class="section-title">Dhomat & <span class="gold-text">Suite-t Tona</span></h2>
+      <p class="section-subtitle">Çdo dhomë është projektuar si një botë e veçantë luksi dhe rehatie.</p>
+    </div>
+
+    <!-- Room Filters -->
+    <div class="room-filters mb-4" data-aos="fade-up">
+      <div class="row g-3 align-items-end">
+        <div class="col-md-3">
+          <label class="filter-label">Filtro sipas Tipit</label>
+          <select id="filterType" class="form-select filter-select">
+            <option value="all">Të gjitha tipet</option>
+            <option value="single">Single Room</option>
+            <option value="double">Double Room</option>
+            <option value="deluxe">Deluxe Room</option>
+            <option value="family">Family Suite</option>
+            <option value="presidential">Presidential Suite</option>
+          </select>
+        </div>
+        <div class="col-md-3">
+          <label class="filter-label">Filtro sipas Çmimit</label>
+          <select id="filterPrice" class="form-select filter-select">
+            <option value="all">Të gjitha çmimet</option>
+            <option value="0-150">Deri €150</option>
+            <option value="150-300">€150 – €300</option>
+            <option value="300-9999">Mbi €300</option>
+          </select>
+        </div>
+        <div class="col-md-3">
+          <label class="filter-label">Filtro sipas Kapacitetit</label>
+          <select id="filterCapacity" class="form-select filter-select">
+            <option value="all">Çdo kapacitet</option>
+            <option value="1">1 Person</option>
+            <option value="2">2 Persona</option>
+            <option value="4">4 Persona</option>
+            <option value="6">6+ Persona</option>
+          </select>
+        </div>
+        <div class="col-md-3">
+          <button id="resetFilters" class="btn btn-outline-gold w-100">
+            <i class="bi bi-arrow-counterclockwise me-2"></i>Fshi Filtrat
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Rooms Grid -->
+    <div class="row g-4" id="roomsGrid">
+      <!-- Rooms injected by JS -->
+      <div class="col-12 text-center py-5" id="roomsLoader">
+        <div class="spinner-border text-gold" role="status">
+          <span class="visually-hidden">Loading...</span>
+        </div>
+        <p class="mt-2 text-muted">Duke ngarkuar dhomat…</p>
+      </div>
+    </div>
+
+    <div id="noRoomsMsg" class="text-center py-5 d-none">
+      <i class="bi bi-search display-4 text-muted"></i>
+      <p class="mt-3 text-muted">Nuk u gjetën dhoma me filtrat e zgjedhura.</p>
+      <button class="btn btn-gold mt-2" id="clearFiltersBtn">Pastro Filtrat</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     ROOM DETAIL MODAL
+     ============================================================ -->
+<div class="modal fade" id="roomDetailModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content border-0 shadow-luxury">
+      <div class="modal-header border-0 pb-0">
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body p-0">
+        <div class="row g-0">
+          <div class="col-md-6">
+            <img id="modalRoomImg" src="" alt="" class="img-fluid h-100 object-fit-cover rounded-start" />
+          </div>
+          <div class="col-md-6 p-4">
+            <div class="modal-badge mb-2" id="modalRoomBadge"></div>
+            <h3 class="modal-room-name" id="modalRoomName"></h3>
+            <p class="text-muted" id="modalRoomDesc"></p>
+            <div class="modal-room-details" id="modalRoomDetails"></div>
+            <div class="modal-price mt-3" id="modalRoomPrice"></div>
+            <div class="d-flex gap-2 mt-4">
+              <button class="btn btn-gold flex-grow-1" id="modalBookBtn">
+                <i class="bi bi-calendar-check me-2"></i>Rezervo
+              </button>
+              <button class="btn btn-outline-dark" data-bs-dismiss="modal">Mbyll</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================
+     PRICING CALENDAR SECTION
+     ============================================================ -->
+<section id="pricing" class="section-padding bg-dark-navy">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="section-tag light">Çmimet</div>
+      <h2 class="section-title text-white">Kalendari i <span class="gold-text">Çmimeve</span></h2>
+      <p class="section-subtitle text-light-muted">Zgjidhni datat dhe llogaritni çmimin tuaj të personalizuar.</p>
+    </div>
+
+    <div class="row g-4">
+      <!-- Calculator Form -->
+      <div class="col-lg-7" data-aos="fade-right">
+        <div class="pricing-card">
+          <h4 class="pricing-card-title">
+            <i class="bi bi-calculator me-2"></i>Llogaritësi i Çmimeve
+          </h4>
+
+          <div class="row g-3 mt-2">
+            <div class="col-md-6">
+              <label class="form-label">Data e Check-in</label>
+              <input type="date" class="form-control fc-dark" id="calcCheckin" />
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Data e Check-out</label>
+              <input type="date" class="form-control fc-dark" id="calcCheckout" />
+            </div>
+            <div class="col-12">
+              <label class="form-label">Tipi i Dhomës</label>
+              <select class="form-select fc-dark" id="calcRoomType">
+                <option value="">Zgjidhni dhomën…</option>
+                <option value="single" data-price="89">Single Room — €89/natë</option>
+                <option value="double" data-price="149">Double Room — €149/natë</option>
+                <option value="deluxe" data-price="249">Deluxe Room — €249/natë</option>
+                <option value="family" data-price="349">Family Suite — €349/natë</option>
+                <option value="presidential" data-price="799">Presidential Suite — €799/natë</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <label class="form-label">Shërbime Shtesë</label>
+              <div class="extras-grid">
+                <label class="extra-item">
+                  <input type="checkbox" class="extra-check" value="breakfast" data-price="25" />
+                  <span class="extra-box">
+                    <i class="bi bi-cup-hot-fill"></i>
+                    <strong>Mëngjes</strong>
+                    <small>+€25/ditë</small>
+                  </span>
+                </label>
+                <label class="extra-item">
+                  <input type="checkbox" class="extra-check" value="airport" data-price="45" />
+                  <span class="extra-box">
+                    <i class="bi bi-airplane-fill"></i>
+                    <strong>Airport Transfer</strong>
+                    <small>+€45 njëherë</small>
+                  </span>
+                </label>
+                <label class="extra-item">
+                  <input type="checkbox" class="extra-check" value="spa" data-price="80" />
+                  <span class="extra-box">
+                    <i class="bi bi-droplet-fill"></i>
+                    <strong>Spa Package</strong>
+                    <small>+€80/person</small>
+                  </span>
+                </label>
+                <label class="extra-item">
+                  <input type="checkbox" class="extra-check" value="parking" data-price="15" />
+                  <span class="extra-box">
+                    <i class="bi bi-p-circle-fill"></i>
+                    <strong>Parking</strong>
+                    <small>+€15/ditë</small>
+                  </span>
+                </label>
+                <label class="extra-item">
+                  <input type="checkbox" class="extra-check" value="latecheckout" data-price="30" />
+                  <span class="extra-box">
+                    <i class="bi bi-clock-fill"></i>
+                    <strong>Late Checkout</strong>
+                    <small>+€30 njëherë</small>
+                  </span>
+                </label>
+              </div>
+            </div>
+          </div>
+
+          <!-- Season Legend -->
+          <div class="season-legend mt-4">
+            <span class="season-badge normal">Ditë Normale (x1.0)</span>
+            <span class="season-badge weekend">Fundjavë (x1.3)</span>
+            <span class="season-badge summer">Sezon Veror (x1.5)</span>
+            <span class="season-badge holiday">Festë (x1.8)</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Summary Box -->
+      <div class="col-lg-5" data-aos="fade-left">
+        <div class="summary-box sticky-top" style="top: 90px;">
+          <div class="summary-header">
+            <i class="bi bi-receipt-cutoff me-2"></i>Rezyme e Rezervimit
+          </div>
+          <div class="summary-body" id="summaryBody">
+            <div class="summary-placeholder text-center py-4">
+              <i class="bi bi-calendar3 display-4 text-muted"></i>
+              <p class="text-muted mt-2">Zgjidhni datat dhe dhomën për të parë çmimin.</p>
+            </div>
+          </div>
+          <div class="summary-footer" id="summaryFooter" style="display:none;">
+            <div class="summary-total-row">
+              <span>TOTALI FINAL</span>
+              <span class="summary-total-price" id="summaryTotal">€0</span>
+            </div>
+            <a href="#booking" class="btn btn-gold w-100 mt-3">
+              <i class="bi bi-calendar-check me-2"></i>Vazhdo me Rezervimin
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SERVICES SECTION
+     ============================================================ -->
+<section id="services" class="section-padding">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="section-tag">Shërbime Premium</div>
+      <h2 class="section-title">Çfarë <span class="gold-text">Ofrojmë</span></h2>
+      <p class="section-subtitle">Çdo shërbim është dizajnuar për të tejkaluar pritjet tuaja më të larta.</p>
+    </div>
+    <div class="row g-4" id="servicesGrid">
+      <!-- Services injected by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     BOOKING / CHECK-IN SECTION
+     ============================================================ -->
+<section id="booking" class="section-padding bg-light-luxury">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="section-tag">Rezervim</div>
+      <h2 class="section-title">Check-in & <span class="gold-text">Rezervim</span></h2>
+      <p class="section-subtitle">Plotëso formularin dhe konfirmo rezervimin tënd në pak sekonda.</p>
+    </div>
+
+    <div class="row justify-content-center">
+      <div class="col-lg-9" data-aos="fade-up">
+        <div class="booking-card">
+          <form id="bookingForm" novalidate>
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label required-label">Emër i Plotë</label>
+                <input type="text" class="form-control" id="bName" placeholder="p.sh. Artan Berisha" required />
+                <div class="invalid-feedback">Emri i plotë është i detyrueshëm.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label required-label">Email</label>
+                <input type="email" class="form-control" id="bEmail" placeholder="email@shembull.com" required />
+                <div class="invalid-feedback">Ju lutem futni një email valid.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label required-label">Telefon</label>
+                <input type="tel" class="form-control" id="bPhone" placeholder="+355 6X XXX XXXX" required />
+                <div class="invalid-feedback">Numri i telefonit është i detyrueshëm.</div>
+              </div>
+              <div class="col-md-6">
+                <label class="form-label required-label">Tipi i Dhomës</label>
+                <select class="form-select" id="bRoomType" required>
+                  <option value="">Zgjidhni dhomën…</option>
+                  <option value="single">Single Room — €89/natë</option>
+                  <option value="double">Double Room — €149/natë</option>
+                  <option value="deluxe">Deluxe Room — €249/natë</option>
+                  <option value="family">Family Suite — €349/natë</option>
+                  <option value="presidential">Presidential Suite — €799/natë</option>
+                </select>
+                <div class="invalid-feedback">Zgjidhni tipin e dhomës.</div>
+              </div>
+              <div class="col-md-4">
+                <label class="form-label required-label">Numri i Personave</label>
+                <select class="form-select" id="bGuests" required>
+                  <option value="">Zgjidhni…</option>
+                  <option value="1">1 Person</option>
+                  <option value="2">2 Persona</option>
+                  <option value="3">3 Persona</option>
+                  <option value="4">4 Persona</option>
+                  <option value="5+">5+ Persona</option>
+                </select>
+                <div class="invalid-feedback">Zgjidhni numrin e personave.</div>
+              </div>
+              <div class="col-md-4">
+                <label class="form-label required-label">Data Check-in</label>
+                <input type="date" class="form-control" id="bCheckin" required />
+                <div class="invalid-feedback">Data e check-in është e detyrueshme.</div>
+              </div>
+              <div class="col-md-4">
+                <label class="form-label required-label">Data Check-out</label>
+                <input type="date" class="form-control" id="bCheckout" required />
+                <div class="invalid-feedback">Data e check-out është e detyrueshme.</div>
+              </div>
+
+              <div class="col-12">
+                <label class="form-label">Shërbime Shtesë</label>
+                <div class="d-flex flex-wrap gap-3">
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="bBreakfast" value="breakfast" />
+                    <label class="form-check-label" for="bBreakfast">
+                      <i class="bi bi-cup-hot-fill text-gold me-1"></i>Mëngjes (+€25/ditë)
+                    </label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="bAirport" value="airport" />
+                    <label class="form-check-label" for="bAirport">
+                      <i class="bi bi-airplane text-gold me-1"></i>Airport Transfer (+€45)
+                    </label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="bSpa" value="spa" />
+                    <label class="form-check-label" for="bSpa">
+                      <i class="bi bi-droplet text-gold me-1"></i>Spa Package (+€80)
+                    </label>
+                  </div>
+                  <div class="form-check">
+                    <input class="form-check-input" type="checkbox" id="bParking" value="parking" />
+                    <label class="form-check-label" for="bParking">
+                      <i class="bi bi-p-circle text-gold me-1"></i>Parking (+€15/ditë)
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-12">
+                <label class="form-label">Kërkesa Speciale</label>
+                <textarea class="form-control" id="bSpecial" rows="3"
+                  placeholder="p.sh. Etazhë të lartë, dhomë me pamje, krevat shtesë, alergjitë…"></textarea>
+              </div>
+
+              <div class="col-12 mt-2">
+                <button type="submit" class="btn btn-gold btn-lg w-100" id="bookingSubmitBtn">
+                  <i class="bi bi-check-circle me-2"></i>Konfirmo Rezervimin
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Booking Success Modal -->
+<div class="modal fade" id="bookingSuccessModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content border-0 text-center p-4">
+      <div class="success-icon-wrap">
+        <i class="bi bi-patch-check-fill text-gold"></i>
+      </div>
+      <h3 class="mt-3">Rezervimi u Dërgua!</h3>
+      <p class="text-muted" id="bookingConfirmMsg">
+        Faleminderit! Rezervimi juaj u regjistrua me sukses. Do të merrni konfirmim me email brenda 15 minutash.
+      </p>
+      <div class="booking-ref-box mt-3">
+        <small class="text-muted d-block">Kodi i Rezervimit</small>
+        <strong class="gold-text fs-4" id="bookingRefCode">#GE-000000</strong>
+      </div>
+      <button class="btn btn-gold mt-4" data-bs-dismiss="modal">
+        <i class="bi bi-house me-2"></i>Kthehu në Faqe
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================
+     RESTAURANT / TABLES SECTION
+     ============================================================ -->
+<section id="restaurant" class="section-padding">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="section-tag">Gastronomi</div>
+      <h2 class="section-title">Restaurant <span class="gold-text">& Tavolina</span></h2>
+      <p class="section-subtitle">Rezervo tavolinën tënde dhe shijoni eksperiencën e kuzhinës Michelin.</p>
+    </div>
+
+    <div class="row g-4">
+      <!-- Reservation Form -->
+      <div class="col-lg-4" data-aos="fade-right">
+        <div class="restaurant-form-card">
+          <h5 class="mb-4"><i class="bi bi-calendar-event me-2 text-gold"></i>Rezervo Tavolinë</h5>
+          <div class="mb-3">
+            <label class="form-label">Data</label>
+            <input type="date" class="form-control" id="restDate" />
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Ora</label>
+            <select class="form-select" id="restTime">
+              <option value="">Zgjidhni orën…</option>
+              <option value="07:00">07:00 — Mëngjes</option>
+              <option value="07:30">07:30 — Mëngjes</option>
+              <option value="08:00">08:00 — Mëngjes</option>
+              <option value="12:00">12:00 — Drekë</option>
+              <option value="12:30">12:30 — Drekë</option>
+              <option value="13:00">13:00 — Drekë</option>
+              <option value="18:00">18:00 — Darkë</option>
+              <option value="19:00">19:00 — Darkë</option>
+              <option value="20:00">20:00 — Darkë</option>
+              <option value="21:00">21:00 — Darkë</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Numri i Personave</label>
+            <select class="form-select" id="restGuests">
+              <option value="">Zgjidhni…</option>
+              <option value="1">1 Person</option>
+              <option value="2">2 Persona</option>
+              <option value="3">3 Persona</option>
+              <option value="4">4 Persona</option>
+              <option value="5">5 Persona</option>
+              <option value="6">6 Persona</option>
+              <option value="7">7 Persona</option>
+              <option value="8">8 Persona</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Emri</label>
+            <input type="text" class="form-control" id="restName" placeholder="Emri juaj…" />
+          </div>
+
+          <div class="selected-table-info mb-3" id="selectedTableInfo" style="display:none;">
+            <div class="alert alert-success-custom">
+              <i class="bi bi-check-circle-fill me-2"></i>
+              Tavolina e zgjedhur: <strong id="selectedTableName">—</strong>
+            </div>
+          </div>
+
+          <button class="btn btn-gold w-100" id="confirmTableBtn" disabled>
+            <i class="bi bi-check-circle me-2"></i>Konfirmo Rezervimin
+          </button>
+
+          <!-- Opening Hours -->
+          <div class="restaurant-hours mt-4">
+            <h6 class="text-gold mb-2"><i class="bi bi-clock me-2"></i>Orari</h6>
+            <div class="hour-row"><span>Mëngjes</span><span>07:00 – 10:30</span></div>
+            <div class="hour-row"><span>Drekë</span><span>12:00 – 15:00</span></div>
+            <div class="hour-row"><span>Darkë</span><span>18:00 – 23:00</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Table Map -->
+      <div class="col-lg-8" data-aos="fade-left">
+        <div class="table-map-card">
+          <div class="table-map-header">
+            <h5><i class="bi bi-layout-three-columns me-2 text-gold"></i>Harta e Restorantit</h5>
+            <div class="table-legend">
+              <span class="legend-item available"><span class="dot"></span>E lirë</span>
+              <span class="legend-item reserved"><span class="dot"></span>E rezervuar</span>
+              <span class="legend-item selected"><span class="dot"></span>E zgjedhur</span>
+            </div>
+          </div>
+          <div class="restaurant-floor" id="restaurantFloor">
+            <!-- Tables injected by JS -->
+            <div class="floor-sections">
+              <div class="floor-section" data-section="Window">
+                <div class="section-label">🪟 Window</div>
+                <div class="section-tables" data-section="Window"></div>
+              </div>
+              <div class="floor-section" data-section="Center">
+                <div class="section-label">🍽️ Center</div>
+                <div class="section-tables" data-section="Center"></div>
+              </div>
+              <div class="floor-section" data-section="Bar">
+                <div class="section-label">🍸 Bar</div>
+                <div class="section-tables" data-section="Bar"></div>
+              </div>
+              <div class="floor-section" data-section="Terrace">
+                <div class="section-label">☀️ Terrace</div>
+                <div class="section-tables" data-section="Terrace"></div>
+              </div>
+              <div class="floor-section" data-section="Garden">
+                <div class="section-label">🌿 Garden</div>
+                <div class="section-tables" data-section="Garden"></div>
+              </div>
+              <div class="floor-section" data-section="Private">
+                <div class="section-label">🔒 Private</div>
+                <div class="section-tables" data-section="Private"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Table Confirmation Modal -->
+<div class="modal fade" id="tableSuccessModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content border-0 text-center p-4">
+      <div class="success-icon-wrap">
+        <i class="bi bi-fork-knife text-gold"></i>
+      </div>
+      <h3 class="mt-3">Tavolina u Rezervua!</h3>
+      <p class="text-muted" id="tableConfirmMsg">Rezervimi juaj i tavolinës u konfirmua me sukses.</p>
+      <button class="btn btn-gold mt-3" data-bs-dismiss="modal">Perfekt!</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============================================================
+     FEEDBACK SECTION
+     ============================================================ -->
+<section id="feedback" class="section-padding bg-light-luxury">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="section-tag">Opinionet</div>
+      <h2 class="section-title">Çfarë Thonë <span class="gold-text">Klientët Tanë</span></h2>
+      <p class="section-subtitle">Eksperiencat e vërteta nga miqtë tanë të çmuar.</p>
+    </div>
+
+    <!-- Testimonials Carousel -->
+    <div id="testimonialsCarousel" class="carousel slide mb-5" data-bs-ride="carousel" data-bs-interval="6000" data-aos="fade-up">
+      <div class="carousel-inner" id="testimonialsInner">
+        <!-- Injected by JS -->
+      </div>
+      <button class="carousel-control-prev testimonial-control" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="prev">
+        <i class="bi bi-chevron-left"></i>
+      </button>
+      <button class="carousel-control-next testimonial-control" type="button" data-bs-target="#testimonialsCarousel" data-bs-slide="next">
+        <i class="bi bi-chevron-right"></i>
+      </button>
+      <div class="carousel-indicators testimonial-dots" id="testimonialDots"></div>
+    </div>
+
+    <!-- Feedback Form -->
+    <div class="row justify-content-center" data-aos="fade-up">
+      <div class="col-lg-7">
+        <div class="feedback-form-card">
+          <h4 class="text-center mb-4">
+            <i class="bi bi-pencil-square text-gold me-2"></i>Lini Opinionin Tuaj
+          </h4>
+          <form id="feedbackForm">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label">Emri</label>
+                <input type="text" class="form-control" id="fbName" placeholder="Emri juaj" required />
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control" id="fbEmail" placeholder="email@shembull.com" required />
+              </div>
+              <div class="col-12">
+                <label class="form-label">Vlerësimi</label>
+                <div class="star-rating" id="starRating">
+                  <span class="star" data-value="1"><i class="bi bi-star-fill"></i></span>
+                  <span class="star" data-value="2"><i class="bi bi-star-fill"></i></span>
+                  <span class="star" data-value="3"><i class="bi bi-star-fill"></i></span>
+                  <span class="star" data-value="4"><i class="bi bi-star-fill"></i></span>
+                  <span class="star" data-value="5"><i class="bi bi-star-fill"></i></span>
+                </div>
+                <input type="hidden" id="fbRating" value="0" />
+              </div>
+              <div class="col-12">
+                <label class="form-label">Komenti</label>
+                <textarea class="form-control" id="fbComment" rows="4"
+                  placeholder="Ndani eksperiencën tuaj me ne…" required></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-gold w-100">
+                  <i class="bi bi-send-fill me-2"></i>Dërgo Opinionin
+                </button>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dynamic Testimonials Added by User -->
+    <div class="row g-4 mt-4" id="dynamicTestimonials"></div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CONTACT SECTION
+     ============================================================ -->
+<section id="contact" class="section-padding bg-dark-navy">
+  <div class="container">
+    <div class="text-center mb-5" data-aos="fade-up">
+      <div class="section-tag light">Kontakt</div>
+      <h2 class="section-title text-white">Na <span class="gold-text">Kontaktoni</span></h2>
+      <p class="section-subtitle text-light-muted">Jemi gjithmonë këtu për çdo pyetje ose kërkesë speciale.</p>
+    </div>
+
+    <div class="row g-4">
+      <!-- Contact Info -->
+      <div class="col-lg-4" data-aos="fade-right">
+        <div class="contact-info-card">
+          <div class="contact-info-item">
+            <div class="ci-icon"><i class="bi bi-geo-alt-fill"></i></div>
+            <div>
+              <strong>Adresa</strong>
+              <p>Rruga Ibrahim Rugova, Blloku<br/>Tiranë 1001, Shqipëri</p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="ci-icon"><i class="bi bi-telephone-fill"></i></div>
+            <div>
+              <strong>Telefon</strong>
+              <p><a href="tel:+35542258888">+355 4 225 8888</a></p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="ci-icon"><i class="bi bi-phone-fill"></i></div>
+            <div>
+              <strong>Celular</strong>
+              <p><a href="tel:+355692058888">+355 69 205 8888</a></p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="ci-icon"><i class="bi bi-envelope-fill"></i></div>
+            <div>
+              <strong>Email</strong>
+              <p><a href="mailto:info@fourseasons-tirana.al">info@fourseasons-tirana.al</a></p>
+            </div>
+          </div>
+          <div class="contact-info-item">
+            <div class="ci-icon"><i class="bi bi-clock-fill"></i></div>
+            <div>
+              <strong>Orari</strong>
+              <p>24/7 Recepsion<br/>Check-in: 14:00 · Check-out: 12:00</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="col-lg-8" data-aos="fade-left">
+        <div class="contact-form-card">
+          <form id="contactForm">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label class="form-label">Emri</label>
+                <input type="text" class="form-control fc-dark" id="cName" placeholder="Emri juaj" required />
+              </div>
+              <div class="col-md-6">
+                <label class="form-label">Email</label>
+                <input type="email" class="form-control fc-dark" id="cEmail" placeholder="email@shembull.com" required />
+              </div>
+              <div class="col-12">
+                <label class="form-label">Subjekti</label>
+                <input type="text" class="form-control fc-dark" id="cSubject" placeholder="Subjekti i mesazhit…" required />
+              </div>
+              <div class="col-12">
+                <label class="form-label">Mesazhi</label>
+                <textarea class="form-control fc-dark" id="cMessage" rows="5"
+                  placeholder="Shkruani mesazhin tuaj këtu…" required></textarea>
+              </div>
+              <div class="col-12">
+                <button type="submit" class="btn btn-gold btn-lg w-100" id="contactSubmitBtn">
+                  <i class="bi bi-send me-2"></i>Dërgo Mesazhin
+                </button>
+              </div>
+            </div>
+          </form>
+
+          <!-- Status messages -->
+          <div id="contactSending" class="contact-status sending" style="display:none;">
+            <div class="spinner-border spinner-border-sm me-2" role="status"></div>
+            Duke dërguar mesazhin…
+          </div>
+          <div id="contactSuccess" class="contact-status success" style="display:none;">
+            <i class="bi bi-check-circle-fill me-2"></i>
+            Mesazhi u dërgua me sukses! Do t'ju kontaktojmë brenda 24 orësh.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer id="footer" class="footer">
+  <div class="footer-top">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Brand -->
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-brand">
+            <h3>Four Seasons <span class="gold-text">Tirana</span></h3>
+            <p class="footer-tagline">Luksi Absolut në Zemër të Bllokut</p>
+          </div>
+          <p class="footer-desc">
+            Hoteli 5-ylësh i Bllokut, Tiranë — ku çdo qëndrim shndërrohet në një kujtim të paharrueshëm.
+          </p>
+          <div class="social-links">
+            <a href="#" class="social-link" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            <a href="#" class="social-link" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="#" class="social-link" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+            <a href="#" class="social-link" aria-label="TripAdvisor"><i class="bi bi-star-fill"></i></a>
+            <a href="#" class="social-link" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="col-lg-2 col-md-6">
+          <h6 class="footer-heading">Quick Links</h6>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#rooms">Dhoma</a></li>
+            <li><a href="#services">Shërbime</a></li>
+            <li><a href="#pricing">Çmime</a></li>
+            <li><a href="#restaurant">Restaurant</a></li>
+            <li><a href="#feedback">Feedback</a></li>
+          </ul>
+        </div>
+
+        <!-- Services Links -->
+        <div class="col-lg-2 col-md-6">
+          <h6 class="footer-heading">Shërbime</h6>
+          <ul class="footer-links">
+            <li><a href="#services">Spa & Wellness</a></li>
+            <li><a href="#services">Swimming Pool</a></li>
+            <li><a href="#services">Breakfast</a></li>
+            <li><a href="#services">Gym</a></li>
+            <li><a href="#services">Conference</a></li>
+            <li><a href="#booking">Rezervime</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact + Newsletter -->
+        <div class="col-lg-4 col-md-6">
+          <h6 class="footer-heading">Na Kontaktoni</h6>
+          <div class="footer-contact">
+            <p><i class="bi bi-geo-alt-fill me-2 text-gold"></i>Rruga Ibrahim Rugova, Blloku, Tiranë 1001</p>
+            <p><i class="bi bi-telephone-fill me-2 text-gold"></i>+355 4 225 8888</p>
+            <p><i class="bi bi-phone-fill me-2 text-gold"></i>+355 69 205 8888</p>
+            <p><i class="bi bi-envelope-fill me-2 text-gold"></i>info@fourseasons-tirana.al</p>
+            <p><i class="bi bi-clock-fill me-2 text-gold"></i>Recepsion 24/7</p>
+          </div>
+
+          <h6 class="footer-heading mt-4">Newsletter</h6>
+          <form class="newsletter-form" id="newsletterForm">
+            <div class="input-group">
+              <input type="email" class="form-control" id="newsletterEmail"
+                     placeholder="Email juaj…" required />
+              <button class="btn btn-gold" type="submit">
+                <i class="bi bi-send-fill"></i>
+              </button>
+            </div>
+          </form>
+          <small class="text-muted-light mt-1 d-block">Merrni ofertat ekskluzive direkt në inbox.</small>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-6 text-center text-md-start">
+          <p class="mb-0">&copy; <span id="currentYear"></span> Four Seasons Hotel Tirana. Të gjitha të drejtat janë të rezervuara.</p>
+        </div>
+        <div class="col-md-6 text-center text-md-end">
+          <p class="mb-0">
+            <a href="#">Politika e Privatësisë</a> ·
+            <a href="#">Kushtet e Shërbimit</a> ·
+            <a href="#">Cookie Policy</a>
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Fake Email Notification Popup -->
+<div class="email-popup" id="emailPopup">
+  <div class="email-popup-inner">
+    <div class="email-popup-icon"><i class="bi bi-envelope-check-fill"></i></div>
+    <div>
+      <strong>Email u dërgua!</strong>
+      <small id="emailPopupMsg">Konfirmimi i rezervimit u dërgua me sukses.</small>
+    </div>
+    <button class="email-popup-close" id="emailPopupClose">&times;</button>
+  </div>
+</div>
+
+<!-- Bootstrap 5 JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+        crossorigin="anonymous"></script>
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+        crossorigin="anonymous"></script>
+<!-- Custom JS -->
+<script src="script.js"></script>
+</body>
+</html>

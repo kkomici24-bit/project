@@ -1,0 +1,167 @@
+{
+  "hotel": {
+    "name": "Four Seasons Hotel Tirana",
+    "slogan": "Luksi Absolut në Zemër të Bllokut",
+    "address": "Rruga Ibrahim Rugova, Blloku, Tiranë 1001, Shqipëri",
+    "phone": "+355 4 225 8888",
+    "mobile": "+355 69 205 8888",
+    "email": "info@fourseasons-tirana.al",
+    "hours": "24/7 Recepsion · Check-in: 14:00 · Check-out: 12:00"
+  },
+  "rooms": [
+    {
+      "id": 1,
+      "type": "single",
+      "name": "Single Room",
+      "description": "Dhomë elegante për një person, e pajisur me krevat të vetëm king-size, pamje nga qyteti dhe të gjitha komoditetet moderne.",
+      "price": 89,
+      "capacity": 1,
+      "size": "22 m²",
+      "features": ["WiFi Falas", "TV 4K", "Mini Bar", "Klima", "Kasafortë"],
+      "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600&q=80",
+      "badge": "Best Value"
+    },
+    {
+      "id": 2,
+      "type": "double",
+      "name": "Double Room",
+      "description": "Dhomë e rehatshme për dy persona, me krevat double deluxe, banjë mermeri dhe pamje mahnitëse nga kopshti.",
+      "price": 149,
+      "capacity": 2,
+      "size": "32 m²",
+      "features": ["WiFi Falas", "TV 4K", "Mini Bar", "Klima", "Balkon"],
+      "image": "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=600&q=80",
+      "badge": "Popular"
+    },
+    {
+      "id": 3,
+      "type": "deluxe",
+      "name": "Deluxe Room",
+      "description": "Dhomë deluxe me dekorime luksoze, çarçafë pambuku premium, hidromesazh dhe shërbim butler personal.",
+      "price": 249,
+      "capacity": 2,
+      "size": "45 m²",
+      "features": ["WiFi Falas", "TV 4K 65\"", "Mini Bar Premium", "Hidromesazh", "Butikëri"],
+      "image": "https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=600&q=80",
+      "badge": "Luxury"
+    },
+    {
+      "id": 4,
+      "type": "family",
+      "name": "Family Suite",
+      "description": "Suite spacioze dhe e rehatshme për familje deri në 4 persona, me dhomë gjumi të ndarë dhe sallë ndenjeje elegante.",
+      "price": 349,
+      "capacity": 4,
+      "size": "65 m²",
+      "features": ["WiFi Falas", "2x TV 4K", "Kuzhinë Mini", "Hidromesazh", "2 Banjo"],
+      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=600&q=80",
+      "badge": "Family"
+    },
+    {
+      "id": 5,
+      "type": "presidential",
+      "name": "Presidential Suite",
+      "description": "Kurorëzimi i luksurit absolut — suite presidenciale me sallë pritjeje, dhomë konferencash private, pishinë private dhe pamje panoramike.",
+      "price": 799,
+      "capacity": 6,
+      "size": "150 m²",
+      "features": ["Butler 24/7", "Pishinë Private", "Jacuzzi", "Sallë Konferencash", "Limuzinë Incluzive"],
+      "image": "https://images.unsplash.com/photo-1631049552057-403cdb8f0658?w=600&q=80",
+      "badge": "Prestige"
+    }
+  ],
+  "services": [
+    { "id": 1, "name": "Spa & Wellness", "icon": "bi-droplet-fill", "description": "Relaks total me masazhe terapeutike, sauna finske dhe tretmane premium të lëkurës.", "price": 80 },
+    { "id": 2, "name": "Swimming Pool", "icon": "bi-water", "description": "Pishinë e jashtme dhe e brendshme me 25m gjatësi, bar aqua dhe zona relaksi.", "price": 0 },
+    { "id": 3, "name": "Airport Transfer", "icon": "bi-airplane-fill", "description": "Transfertë luksoze nga/drejt aeroportit me automjete premium dhe shofer profesionist.", "price": 45 },
+    { "id": 4, "name": "Breakfast Buffet", "icon": "bi-cup-hot-fill", "description": "Mëngjes i pasur me produkte organike lokale, pastry artizanale dhe stacion kafeje premium.", "price": 25 },
+    { "id": 5, "name": "Room Service 24/7", "icon": "bi-bell-fill", "description": "Shërbim dhome 24 orë me menu të plotë nga kuzhinieri ynë me yje Michelin.", "price": 0 },
+    { "id": 6, "name": "Laundry & Dry Clean", "icon": "bi-shield-check", "description": "Shërbim lavanderisë dhe pastrimi kimik me dorëzim brenda 6 orësh.", "price": 15 },
+    { "id": 7, "name": "Conference Room", "icon": "bi-people-fill", "description": "Salla moderne konferencash për deri 150 persona me teknologji audio-vizuale të fundit.", "price": 200 },
+    { "id": 8, "name": "Fitness & Gym", "icon": "bi-activity", "description": "Palestër e plotë me pajisje Technogym, instruktor personal dhe klasa yoga.", "price": 0 }
+  ],
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Alessandro Ferrari",
+      "role": "Businessman, Milan",
+      "rating": 5,
+      "comment": "Qëndrova në Presidential Suite dhe ishte eksperiencë e paharrueshme. Shërbimi ishte i shkëlqyer, ushqimi fantastic dhe pamja mahnitëse. Do të kthehem patjetër!",
+      "avatar": "https://randomuser.me/api/portraits/men/32.jpg",
+      "date": "Mars 2025"
+    },
+    {
+      "id": 2,
+      "name": "Sophie Laurent",
+      "role": "Travel Blogger, Paris",
+      "rating": 5,
+      "comment": "Four Seasons Tirana është hoteli më luksoz që kam qëndruar ndonjëherë. Spa-ja ishte fenomenale dhe stafi ishte jashtëzakonisht i sjellshëm. 10/10!",
+      "avatar": "https://randomuser.me/api/portraits/women/44.jpg",
+      "date": "Shkurt 2025"
+    },
+    {
+      "id": 3,
+      "name": "Markus Weber",
+      "role": "CEO, Berlin",
+      "rating": 5,
+      "comment": "Organizova konferencën time ndërkombëtare këtu dhe gjithçka ishte perfekte. Sallat moderne, catering i shkëlqyer dhe koordinim profesional.",
+      "avatar": "https://randomuser.me/api/portraits/men/58.jpg",
+      "date": "Janar 2025"
+    },
+    {
+      "id": 4,
+      "name": "Elena Petrova",
+      "role": "Honeymoon Guest, Moscow",
+      "rating": 5,
+      "comment": "Muajin e mjaltit e kaluam këtu dhe ishte si një ëndërr. Dhoma Deluxe ishte e mrekullueshme, surprizat romantike nga stafi na lanë pa fjalë.",
+      "avatar": "https://randomuser.me/api/portraits/women/28.jpg",
+      "date": "Dhjetor 2024"
+    },
+    {
+      "id": 5,
+      "name": "James Thompson",
+      "role": "Family Traveler, London",
+      "rating": 4,
+      "comment": "Familja jonë me 4 fëmijë qëndruam në Family Suite. Fëmijët u çmendën me pishinën dhe stafi na trajtoi si mbretëri. Shumë i rekomanduar!",
+      "avatar": "https://randomuser.me/api/portraits/men/71.jpg",
+      "date": "Nëntor 2024"
+    }
+  ],
+  "restaurant": {
+    "tables": [
+      { "id": 1, "number": "T-01", "capacity": 2, "location": "Window", "status": "available" },
+      { "id": 2, "number": "T-02", "capacity": 2, "location": "Window", "status": "reserved" },
+      { "id": 3, "number": "T-03", "capacity": 4, "location": "Center", "status": "available" },
+      { "id": 4, "number": "T-04", "capacity": 4, "location": "Center", "status": "available" },
+      { "id": 5, "number": "T-05", "capacity": 6, "location": "Terrace", "status": "available" },
+      { "id": 6, "number": "T-06", "capacity": 2, "location": "Bar", "status": "available" },
+      { "id": 7, "number": "T-07", "capacity": 8, "location": "Private", "status": "reserved" },
+      { "id": 8, "number": "T-08", "capacity": 4, "location": "Garden", "status": "available" },
+      { "id": 9, "number": "T-09", "capacity": 2, "location": "Window", "status": "available" },
+      { "id": 10, "number": "T-10", "capacity": 6, "location": "Terrace", "status": "available" },
+      { "id": 11, "number": "T-11", "capacity": 4, "location": "Center", "status": "reserved" },
+      { "id": 12, "number": "T-12", "capacity": 2, "location": "Bar", "status": "available" }
+    ],
+    "hours": {
+      "breakfast": "07:00 - 10:30",
+      "lunch": "12:00 - 15:00",
+      "dinner": "18:00 - 23:00"
+    }
+  },
+  "pricing": {
+    "seasons": {
+      "normal": 1.0,
+      "weekend": 1.3,
+      "summer": 1.5,
+      "holiday": 1.8
+    },
+    "extras": {
+      "breakfast": 25,
+      "airportTransfer": 45,
+      "spa": 80,
+      "parking": 15,
+      "lateCheckout": 30
+    },
+    "tax": 0.1
+  }
+}
